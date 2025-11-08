@@ -9,7 +9,7 @@ const localizer = momentLocalizer(moment);
 
 // Create axios instance directly
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: 'https://vercel.com/poojithas-projects-6ad35736/event-mate-backend-v2j6/api',
   headers: {
     'Content-Type': 'application/json',
   },
